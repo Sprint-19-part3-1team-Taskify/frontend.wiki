@@ -27,17 +27,17 @@
 ---
 
 ## 📘 Wiki 목차
-- [Getting Started (개발 환경 세팅)](./02-Getting-Started-(개발-환경-세팅))
-- [Tech Stack (기술 스택)](./03---Tech-Stack-(기술-스택))
-- [Project Architecture (프로젝트 구조)](./04---Project-Architecture-(프로젝트-구조))
-- [Development Guide (개발 가이드)](./05---Development-Guide-(개발-가이드))
-  - [Git Branch Strategy (브랜치 전략)](./06---Git-Branch-Strategy-(브랜치-전략))
-  - [Commit Conventions (커밋 규칙)](./07---Commit-Conventions-(커밋-규칙))
-  - [Code Style Guide (코딩 컨벤션)](./08---Code-Style-Guide-(코딩-컨벤션))
-- [API Documentation (API 문서)](./09---API-Documentation-(API-문서))
-- [Design Document (디자인 문서)](./10---Design-Document-(디자인-문서))
-- [Setup & Deployment (배포 & 설정)](./11---Setup-&-Deployment-(배포-&-설정))
-- [Troubleshooting (문제 해결)](./12---Troubleshooting-(문제-해결))
-- [Retrospective (회고)](./13---Retrospective-(회고))
+- [Getting Started (개발 환경 세팅)](./02-Getting-Started)
+- [Tech Stack (기술 스택)](./03-Tech-Stack)
+- [Project Architecture (프로젝트 구조)](./04-Project-Architecture)
+- [Development Guide (개발 가이드)](./05-Development-Guide)
+  - [Git Branch Strategy (브랜치 전략)](./06-Git-Branch-Strategy)
+  - [Commit Conventions (커밋 규칙)](./07-Commit-Conventions)
+  - [Code Style Guide (코딩 컨벤션)](./08-Code-Style-Guide)
+- [API Documentation (API 문서)](./09-API-Documentation)
+- [Design Document (디자인 문서)](./10-Design-Document)
+- [Setup & Deployment (배포 & 설정)](./11-Setup-Deployment)
+- [Troubleshooting (문제 해결)](./12-Troubleshooting)
+- [Retrospective (회고)](./13-Retrospective)
 
 ---
