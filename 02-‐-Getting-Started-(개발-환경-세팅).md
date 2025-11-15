@@ -4,24 +4,11 @@ Next.js + SCSS + axios + dnd-kit + ESLint + Prettier + S3/CloudFront 기반 프�
 
 ---
 
-## 📦 1. 프로젝트 생성
+## 📦 1. 레포지토리 클론
 
-npx create-next-app@latest
-
-
-설정 추천:
-
-TypeScript ❌ No
-
-ESLint ✔ Yes
-
-Tailwind ❌ No
-
-App Router ✔ Yes
-
-src 디렉토리 ✔ Yes
-
-import alias ✔ Yes
+```bash
+git clone https://github.com/Sprint-19-part3-1team-Taksify/frontend.git
+cd frontend
 
 📚 2. 필수 라이브러리 설치
 ---
