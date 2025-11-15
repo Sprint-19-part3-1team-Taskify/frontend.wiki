@@ -46,9 +46,13 @@ npm install -D eslint-plugin-react eslint-plugin-react-hooks eslint-plugin-impor
 NEXT_PUBLIC_API_URL=
 
 AWS_S3_REGION=
+
 AWS_S3_BUCKET=
+
 AWS_S3_UPLOAD_URL=
+
 AWS_S3_ACCESS_KEY=
+
 AWS_S3_SECRET_KEY=
 
 
