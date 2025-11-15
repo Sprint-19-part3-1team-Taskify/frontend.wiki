@@ -6,7 +6,7 @@
 ---
 
 ## 📌 프로젝트 개요
-- **프로젝트명:*Taksify*  
+- **프로젝트명:*Taskify*  
 - **핵심 기능:** Drag & Drop UI, 인증, 파일 업로드, CDN, 반응형 UI  
 - **기술 스택:** Next.js, React, SCSS, axios, dnd-kit, AWS S3, CloudFront  
 - **목표:** 유지보수성과 확장성을 갖춘 프론트엔드 서비스 구축
