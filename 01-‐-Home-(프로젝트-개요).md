@@ -27,7 +27,7 @@
 ---
 
 ## 📘 Wiki 목차
-- [Getting Started (개발 환경 세팅)](./02---Getting-Started-(개발-환경-세팅))
+- [Getting Started (개발 환경 세팅)](./02-Getting-Started-(개발-환경-세팅))
 - [Tech Stack (기술 스택)](./03---Tech-Stack-(기술-스택))
 - [Project Architecture (프로젝트 구조)](./04---Project-Architecture-(프로젝트-구조))
 - [Development Guide (개발 가이드)](./05---Development-Guide-(개발-가이드))
