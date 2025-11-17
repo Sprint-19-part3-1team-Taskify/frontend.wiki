@@ -4,7 +4,8 @@
 
 ## 📌 브랜치 종류
 
-- main — 배포 브랜치  
+- main — 배포 브랜치
+- dev - 개발 브랜치  
 - feature/기능명 — 기능 개발  
 - fix/버그명 — 버그 수정  
 
@@ -28,9 +29,11 @@ fix/axios-error
 ---
 ## 기본 Git 흐름
 
-1. `main` pull
-2. `feature/기능명` 브랜치 생성
-3. 코드 작성
-4. 커밋 → PR
-5. 코드 리뷰
-6. main merge
+1. main pull(배포 기준)
+2. dev pull(개발 기준)
+3. feature/기능명 브랜치 생성(dev 기준)
+4. 개발
+5. feature → dev 로 PR
+6. 리뷰 → dev merge
+7. 배포할 때 dev → main PR
+8. main merge → 배포 완료
